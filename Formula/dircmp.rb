@@ -1,28 +1,28 @@
 class Dircmp < Formula
   desc "Terminal TUI for comparing two directories side by side"
   homepage "https://github.com/ilyasturki/dircmp"
-  version "1.6.0"
+  version "1.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/ilyasturki/dircmp/releases/download/v#{version}/dircmp-darwin-arm64"
-      sha256 "c1f026dcc174ad1a8ec40912a9082167daa411873b17d56a0b3dbeed36168654"
+      sha256 "d17a43548b43e96844321b7f37b5688531a2cc939d208743e3a37af5f88b8692"
     end
     on_intel do
       url "https://github.com/ilyasturki/dircmp/releases/download/v#{version}/dircmp-darwin-x64"
-      sha256 "5b81fe5dc3247db3b51b8cae8b4e4cf69502cba1a8cd410c1e6d26d2a3b50725"
+      sha256 "a4715d70233578dcf9a1127fb7c4e523ca1939f6c03911584821322a88b9f353"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/ilyasturki/dircmp/releases/download/v#{version}/dircmp-linux-arm64"
-      sha256 "a4c22b1461e8fcb9e52e6cae92c77995f0fa6bfc7db8b2d3ff593e36f862bc4d"
+      sha256 "ba92be3c11be2798f9f7cd50e39f5b47f75df5641e93b430ba552a1feb42213a"
     end
     on_intel do
       url "https://github.com/ilyasturki/dircmp/releases/download/v#{version}/dircmp-linux-x64"
-      sha256 "4b243fe80e817790d90bc2d117f568ade6e319ab23b88e810c40cf241353fc18"
+      sha256 "e83bfe69284ee72020f0a8ceb586ac25cc98684235dd220ae39f87e7a771d580"
     end
   end
 
